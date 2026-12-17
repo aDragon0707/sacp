@@ -1,0 +1,11 @@
+{
+  "evidence_kind": "synthetic",
+  "revision": "rev-2",
+  "deployment_evidence": "fixture: deployment metadata and sampled assets agree",
+  "deployment_observations": [
+    {"id":"deploy-2","revision":"rev-2","provider":"fixture-host","event":"accepted","digest":"fixture","time":"2026-12-17T01:00:01+00:00"},
+    {"id":"deploy-2","revision":"rev-2","provider":"fixture-host","event":"healthy","digest":"fixture","time":"2026-12-17T01:00:02+00:00"}
+  ],
+  "browser_replay": {"scope":"chromium_replay","revision":"rev-2","result":"pass","evidence_ref":"fixture/replay","verified_checks":["closeup_auto","closeup_explicit","half_body_overlay_wipe"]},
+  "iphone_rear_camera": null
+}
