@@ -1,15 +1,16 @@
 # Development and verification
 
-Use Python 3.11 or 3.12. Run commands from the repository root. The core runtime uses the standard library; protocol and CI tooling require PyYAML. LangGraph dependencies are optional and explicit.
+Use Python 3.11 or 3.12. Run commands from the repository root. The core runtime uses the standard library; protocol and CI tooling require PyYAML.
 
 ## Setup
 
 ```bash
 python -m pip install -r requirements-ci.txt
+# Only for the LangGraph integration suite
 python -m pip install -r requirements-integration.txt
 ```
 
-The second command is required for the integration suite, not for using the base engine. There is no published `pip install sacp` distribution in this snapshot.
+There is no published `pip install sacp` distribution in this snapshot.
 
 ## Stable suite interface
 
